@@ -1,0 +1,6 @@
+{
+  "name": "Persian Inventory Management System",
+  "description": "نرم افزار پیشرفته و مدرن انبارداری مینیمال و هوشمند به زبان فارسی با قابلیت های فرمول ساخت، تولید، و گزارشات پویا",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

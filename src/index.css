@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+
+  /* High Density Crimson Custom Overrides */
+  --color-rose-50: #fdeaea;
+  --color-rose-100: #fcd5d5;
+  --color-rose-200: #f8afaf;
+  --color-rose-300: #f47b7b;
+  --color-rose-400: #ef4444;
+  --color-rose-500: #dc2626;
+  --color-rose-600: #b91c1c;
+  --color-rose-700: #991b1b;
+  --color-rose-800: #800000;
+  --color-rose-900: #800000;
+  --color-rose-950: #4a0000;
+
+  /* High Density Slate Greys & Borders */
+  --color-stone-50: #f8fafc;
+  --color-stone-100: #f1f5f9;
+  --color-stone-150: #e2e8f0;
+  --color-stone-200: #e2e8f0;
+  --color-stone-250: #cbd5e1;
+  --color-stone-300: #cbd5e1;
+  --color-stone-400: #94a3b8;
+  --color-stone-500: #64748b;
+  --color-stone-600: #475569;
+  --color-stone-700: #334155;
+  --color-stone-800: #1e293b;
+  --color-stone-900: #5c0606; /* Deep crimson for sidebar background */
+  --color-stone-950: #3a0202; /* Very dark crimson background accent */
+  --color-stone-250-raw: #cbd5e1;
+}
+
+body {
+  font-family: "Vazirmatn", var(--font-sans);
+  direction: rtl;
+  text-align: right;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* High Density Compact Layout Overrides */
+.rounded-2xl {
+  border-radius: 8px !important; /* Uniform tight rounding (8px) for cards */
+}
+.rounded-xl {
+  border-radius: 6px !important; /* Uniform tight rounding (6px) for pills/buttons */
+}
+.rounded-3xl {
+  border-radius: 10px !important;
+}
+
+/* Content Container Density Gaps */
+.p-8 {
+  padding: 1.25rem !important; /* Content padding 20px instead of 32px */
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: 1rem !important; /* Closer component vertical gaps (16px) */
+}
+
+/* Highly Compact Table Metrics */
+table th {
+  background-color: #f1f5f9 !important;
+  color: #64748b !important;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+table td {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+  font-size: 12px !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* Compact Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print Layout Optimizations */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: white !important;
+    color: black !important;
+    font-size: 11px !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-shadow-none {
+    box-shadow: none !important;
+    border: 1px solid #e2e8f0 !important;
+  }
+}
